@@ -1,0 +1,6 @@
+{
+  "name": "Internship Portal",
+  "description": "A modern, AI-powered internship portal for students to find and apply for opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
